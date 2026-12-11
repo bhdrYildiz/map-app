@@ -102,7 +102,7 @@ const Map = ({ showFilterPanel }) => {
 
           const popup = new maplibregl.Popup().setDOMContent(popupNode);
           marker.setPopup(popup);
-          
+
           newMarkers.push(marker);
         } else {
           console.error(`geçersiz konum noktası: ${point._id}`);
@@ -136,10 +136,7 @@ const Map = ({ showFilterPanel }) => {
 
   return (
     <div className="w-full h-screen relative">
-      <div
-        className="map-container w-full h-full"
-        ref={mapContainerRef}
-      />
+      <div className="map-container w-full h-full" ref={mapContainerRef} />
       {showFilterPanel && (
         <div className="absolute top-0 left-0 w-full bg-white shadow-lg p-4 h-80 overflow-y-auto flex">
           <div className="flex-shrink-0 w-64">
